@@ -110,7 +110,7 @@ Try these in the Expert Copilot to validate answer quality:
 ## Project Structure
 
 ```
-ai_kk/
+OpsBrain/
 ├── backend/
 │   ├── app/
 │   │   ├── main.py              # FastAPI routes
