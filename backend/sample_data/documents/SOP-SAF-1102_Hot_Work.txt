@@ -1,0 +1,37 @@
+SAFETY OPERATING PROCEDURE
+Document: SOP-SAF-1102
+Title: Permit to Work — Hot Work Operations
+Revision: 4.2
+Effective Date: 01-Mar-2024
+
+SCOPE:
+This procedure applies to all hot work activities in hazardous areas of the refinery unit,
+including welding, cutting, grinding, and any operation producing sparks or open flames.
+
+EQUIPMENT TAGS AFFECTED: All areas classified Zone 1 and Zone 2 per OISD-118
+
+PRECAUTIONS:
+1. Obtain valid Permit to Work from Area Authority before commencing
+2. Gas test atmosphere — LEL must be < 1% before and during work
+3. Fire watch personnel stationed within 10 meters throughout operation
+4. Fire extinguishers (CO2 and DCP) positioned at work site
+5. All personnel must wear appropriate PPE per Factory Act requirements:
+   - Flame-resistant coveralls
+   - Safety goggles and face shield
+   - Leather gloves and safety boots
+   - Hard hat with chin strap
+
+EMERGENCY PROCEDURES:
+- On gas detection alarm: STOP work immediately, evacuate area
+- On fire: Activate nearest manual call point, use appropriate extinguisher
+- Emergency contact: Control Room ext. 2200
+
+COMPLIANCE REQUIREMENTS:
+- Factory Act 1948, Section 40-B (Hazardous processes)
+- OISD-118 (Fire and Safety Requirements for Petroleum Industry)
+- PESO Rules for Static and Mobile Pressure Vessels
+
+TRAINING: All personnel must complete Hot Work Safety training (valid 12 months)
+Last Audit Finding: FA-02 — Emergency exit routes verified compliant (Audit-2024-Q1)
+
+Approved: Safety Manager — K. Reddy

@@ -1,0 +1,42 @@
+INSPECTION REPORT
+Report Number: INS-2024-0892
+Equipment: HX-305 Shell & Tube Heat Exchanger
+Inspection Date: 22-Feb-2024
+Inspector: NDT Team — Level II Certified
+
+INSPECTION TYPE: Quarterly External + Thickness Survey
+Method: Ultrasonic Thickness Gauging (UTG), Visual Inspection
+
+FINDINGS:
+Location: Tube Sheet (Channel Side)
+- Minimum thickness measured: 8.2 mm (Original: 12.7 mm, Minimum allowable: 7.5 mm)
+- Corrosion rate calculated: 0.18 mm/year (Acceptable limit: 0.25 mm/year)
+- Status: ACCEPTABLE — Monitor next quarter
+
+Location: Shell Nozzle N3 (Process Inlet)
+- External corrosion observed — blistering under insulation
+- Thickness: 11.1 mm (Original: 14.3 mm)
+- Status: ATTENTION REQUIRED — Schedule insulation removal and detailed inspection
+
+Location: Baffle Plate Zone (Tube Bundle)
+- Three tubes identified with wall thinning < minimum allowable
+- Tubes: Row 4 #12, Row 7 #8, Row 11 #15
+- Status: PLUG REQUIRED — Schedule tube plugging at next turnaround
+
+PROCESS PARAMETERS AT INSPECTION:
+- Shell side temperature: 145°C (Design: 180°C)
+- Tube side pressure: 12.5 bar (Design: 16 bar)
+- Heat duty: 4.2 MW (Design: 5.8 MW — 72% of design, fouling factor exceeded)
+
+REGULATORY COMPLIANCE:
+- PESO-02: Hydrostatic test certificate valid until Dec-2025
+- OISD-163: Pipeline integrity management — inspection documented
+- ISO 9001: Inspection records filed in QMS system
+
+RECOMMENDATIONS:
+1. Plug three identified tubes before next operating cycle
+2. Remove insulation at N3 nozzle for CUI assessment
+3. Schedule chemical cleaning — fouling factor at 0.003 (limit: 0.002)
+4. Cathodic protection survey due per OISD-226 (next due: Aug-2024)
+
+Next Inspection: May-2024 (Quarterly)

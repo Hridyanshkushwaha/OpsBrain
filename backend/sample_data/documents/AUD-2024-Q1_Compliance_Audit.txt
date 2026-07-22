@@ -1,0 +1,51 @@
+REGULATORY COMPLIANCE AUDIT REPORT
+Audit Number: AUD-2024-Q1-001
+Audit Type: Factory Act & OISD Compliance Assessment
+Audit Date: 10-Jan-2024
+Auditor: External — Bureau Veritas India
+Scope: Refinery Unit — Process Area & Tank Farm
+
+EXECUTIVE SUMMARY:
+Overall compliance assessment conducted against Factory Act 1948, OISD standards (117, 118, 144, 163, 226),
+PESO regulations, and ISO 9001:2015 requirements.
+
+COMPLIANCE SCORES:
+- Factory Act: 75% (6 of 8 requirements met)
+- OISD Standards: 60% (3 of 5 requirements met)
+- PESO: 50% (2 of 4 requirements met)
+- ISO 9001: 80% (4 of 5 requirements met)
+
+FINDINGS — CRITICAL:
+1. FA-04 GAP: Machinery guarding missing on COMP-201 drive coupling
+   Evidence: Visual inspection 10-Jan-2024, Photo Ref: AUD-P-0041
+   Recommendation: Install coupling guard within 30 days
+
+2. PESO-01 GAP: Pressure vessel license for V-201 expires 28-Feb-2024
+   Evidence: License copy on file — expiry date confirmed
+   Recommendation: Submit renewal application to PESO immediately
+
+3. OISD-117 GAP: Fire water ring main pressure test overdue (last test: Jun-2023)
+   Evidence: Test records reviewed — 18-month gap
+   Recommendation: Conduct pressure test and document per OISD-117 format
+
+FINDINGS — HIGH:
+4. FA-02 COMPLIANT: Emergency exit routes clearly marked and unobstructed
+   Evidence: Walkthrough audit documented, photoluminescent signs installed 2023
+
+5. FA-08 COMPLIANT: Incident INC-2024-0034 reported within 48 hours
+   Evidence: Incident report timestamp vs notification log
+
+6. ISO-03 GAP: 3 corrective actions open beyond 30-day closure target
+   Evidence: QMS CAR register — CAR-2023-089, CAR-2023-102, CAR-2024-003
+
+EVIDENCE PACKAGE:
+- Safety audit walkthrough checklist (FA-02, FA-03)
+- PPE distribution records (FA-03)
+- Training records for 24 months (FA-07)
+- Fire water system inspection log (OISD-117)
+- Pressure vessel hydrostatic test certificates (PESO-02)
+- Calibration records for measuring equipment (ISO-04)
+
+NEXT AUDIT: Q3-2024 (July 2024)
+
+Equipment Referenced: P-101, COMP-201, V-201, HX-305, Tank T-401

@@ -1,0 +1,52 @@
+OPERATING INSTRUCTION
+Document: SOP-OPS-2201
+Title: Centrifugal Pump Startup and Normal Operation — P-101, P-102, P-103
+Revision: 6.0
+Effective Date: 15-Jan-2024
+
+EQUIPMENT:
+- P-101: Crude Transfer Pump (Centrifugal, 150 m³/h, 45m head)
+- P-102: Product Transfer Pump (Centrifugal, 120 m³/h, 38m head)
+- P-103: Slop Pump (Centrifugal, 80 m³/h, 30m head)
+
+PRE-STARTUP CHECKS:
+1. Verify suction valve 100% open, discharge valve minimum flow recirculation open
+2. Confirm bearing lubrication — grease level at indicator mark
+3. Check coupling guard in place (Factory Act FA-04 compliance)
+4. Verify seal flush system pressurized (min 2 bar above suction)
+5. Confirm motor space heater energized (if ambient < 10°C)
+6. Check vibration baseline: < 2.5 mm/s on bearing housing
+
+STARTUP SEQUENCE:
+1. Open suction valve fully
+2. Crack open discharge valve to 10%
+3. Start motor — observe amperage (normal: 42A for P-101)
+4. Gradually open discharge valve to operating position
+5. Verify flow: minimum 60 m³/h (40% BEP) to prevent recirculation damage
+6. Monitor bearing temperature — alarm at 75°C, trip at 85°C
+7. Monitor vibration — alarm at 4.5 mm/s, trip at 7.0 mm/s
+
+NORMAL OPERATING PARAMETERS — P-101:
+- Flow: 120-150 m³/h
+- Discharge pressure: 4.2-4.8 bar
+- Bearing temperature: 45-60°C
+- Vibration: < 2.5 mm/s
+- Motor current: 38-45A
+
+SHUTDOWN:
+1. Close discharge valve gradually
+2. Stop motor
+3. Close suction valve
+4. Depressurize casing via drain
+
+SAFETY:
+- PPE required: Safety helmet, safety shoes, hearing protection
+- Lockout/Tagout per SOP-SAF-1102 before maintenance
+- Minimum flow interlock FIC-101A must remain enabled
+
+MAINTENANCE CROSS-REFERENCE:
+- WO-2024-1847: P-101 bearing failure and seal leak (Jan-2024)
+- Next PM: 2026-07-15 (Planned shutdown)
+- Lubrication: Quarterly per SOP-WI-2345
+
+COMPLIANCE: Factory Act, OISD-117, ISO 9001

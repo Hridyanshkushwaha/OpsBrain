@@ -1,0 +1,31 @@
+MAINTENANCE WORK ORDER
+Work Order Number: WO-2024-1847
+Equipment Tag: P-101
+Equipment Description: Centrifugal Transfer Pump
+Date: 15-Jan-2024
+Priority: High
+
+SYMPTOMS REPORTED:
+Excessive vibration on pump bearing housing (>7.5 mm/s). Seal leak detected at mechanical seal gland.
+Operating temperature elevated to 78°C (normal: 55°C).
+
+WORK PERFORMED:
+1. Vibration analysis performed — dominant frequency at 1x running speed indicating misalignment
+2. Laser alignment check between motor and pump — found 0.15mm offset (tolerance: 0.05mm)
+3. Mechanical seal replaced (Part No: MS-4450-SS)
+4. Bearing lubrication verified — found inadequate grease (last lubrication: 8 months ago)
+5. Coupling inspected — minor wear on spider insert
+
+ROOT CAUSE:
+Primary: Misalignment between motor and pump causing bearing loading
+Contributing: Inadequate lubrication interval (SOP-WI-2345 specifies quarterly)
+
+RECOMMENDATIONS:
+- Re-align P-101 and P-102 during next planned shutdown (2026-07-15)
+- Implement quarterly lubrication PM per SOP-WI-2345
+- Install continuous vibration monitoring on bearing housing
+- Review minimum flow operation — pump operated below 40% BEP for extended periods
+
+REGULATORY REFERENCES: Factory Act Section 21, OISD-117
+Completed By: R. Sharma (Maintenance Lead)
+Approved By: A. Patel (Plant Manager)

@@ -1,0 +1,44 @@
+INCIDENT REPORT & ROOT CAUSE ANALYSIS
+Incident Number: INC-2024-0034
+Classification: Near Miss — Tier 2
+Date of Incident: 08-Mar-2024
+Location: Tank Farm — Tank T-401
+Equipment: T-401 Crude Storage Tank (Capacity: 5000 m³)
+
+INCIDENT DESCRIPTION:
+During routine transfer operation from T-401 to P-101 suction header, the tank level gauge
+(LG-401A) failed to update. Operator relied on manual dip tape measurement which was delayed.
+Tank level approached 95% capacity before high-level alarm (LAH-401) activated. Transfer was
+stopped manually. No spillage occurred. Potential overflow volume estimated at 50 m³ if undetected.
+
+IMMEDIATE ACTIONS:
+1. Transfer operation suspended
+2. Level gauge LG-401A isolated and tagged out
+3. Independent level verification by dip tape — actual level 93.5%
+4. Area cordoned pending investigation
+
+ROOT CAUSE ANALYSIS (5-Why):
+Why 1: Why did level approach overflow? — High-level alarm was only active alarm
+Why 2: Why was level gauge not reading? — Float mechanism stuck due to wax deposition
+Why 3: Why was wax deposition not detected? — Level gauge PM not performed since commissioning
+Why 4: Why was PM not performed? — Level instruments not included in PM schedule
+Why 5: Why not in PM schedule? — Gap in asset register during last CMMS update
+
+CONTRIBUTING FACTORS:
+- No redundant level indication (single LG-401A, no independent LAHH switch)
+- Transfer rate exceeded normal — 180 m³/h vs standard 120 m³/h
+- Control room HMI trend for T-401 level frozen (not noticed for 45 minutes)
+
+CORRECTIVE ACTIONS:
+1. Install independent high-high level switch LAHH-401 (SIL-1 rated) — Due: Apr-2024
+2. Add all tank level instruments to quarterly PM schedule
+3. Implement transfer rate limiting interlock at 130 m³/h
+4. HMI freeze detection alarm to be configured
+
+LESSONS LEARNED:
+- Near-miss on tank overflow — install independent high-high level switch
+- Pattern: Level instrument failures on T-401, T-402, T-403 (all same gauge type)
+- Cross-reference: Similar incident at adjacent refinery (Industry DB-2023-0891)
+
+REGULATORY NOTIFICATION: Reported to Factory Inspector within 48 hours per Factory Act FA-08
+Related Equipment: P-101, P-102, LG-401A, LAH-401, Tank T-401

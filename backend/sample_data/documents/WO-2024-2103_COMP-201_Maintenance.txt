@@ -1,0 +1,31 @@
+MAINTENANCE WORK ORDER
+Work Order Number: WO-2024-2103
+Equipment Tag: COMP-201
+Equipment Description: Reciprocating Compressor — Stage 1
+Date: 28-Feb-2024
+Priority: Medium
+
+SYMPTOMS:
+Elevated discharge temperature (98°C vs normal 75°C). Intermittent anti-surge valve cycling.
+
+WORK PERFORMED:
+1. Valve plate inspection — moderate wear on suction valve plates
+2. Discharge temperature sensor calibrated (TI-201A)
+3. Anti-surge control valve stroke test — response within spec
+4. Oil analysis sample collected — elevated iron content (15 ppm, limit 10 ppm)
+5. Motor cooling fins cleaned — blocked with process dust
+
+ROOT CAUSE:
+Valve plate wear causing reduced efficiency and elevated discharge temperature.
+Motor cooling degradation contributing to elevated bearing temperatures.
+
+RECOMMENDATIONS:
+- Replace valve plates at next turnaround (Aug-2024)
+- Monitor discharge temperature — alarm threshold review to 90°C
+- Schedule oil analysis monthly until iron content normalizes
+- Install machinery guard on drive coupling per AUD-2024-Q1 finding FA-04
+
+REGULATORY: PESO-04 (Safety relief valve tested 15-Jan-2024 — PASS)
+Related: OISD-163 pipeline integrity, SOP-OPS-2201
+
+Completed By: M. Khan (Rotating Equipment Engineer)
